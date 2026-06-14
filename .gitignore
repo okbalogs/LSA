@@ -1,0 +1,5 @@
+lsa
+*.iso
+*.img
+*qemu.log
+.DS_Store

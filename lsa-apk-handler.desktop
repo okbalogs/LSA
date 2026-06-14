@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=LSA APK Installer
+Exec=/home/balogun/.local/bin/lsa install %f
+MimeType=application/vnd.android.package-archive;
+Icon=package-x-generic
+NoDisplay=true
+Terminal=true
+Comment=Install Android APK files via LSA (Linux Subsystem for Android)
+Categories=System;
